@@ -1,0 +1,19 @@
+PASS spawn, settle, accelerate, brake: Amber Ridge · Clay flow
+PASS spawn, settle, accelerate, brake: Cedar Crossing · Woodland
+PASS spawn, settle, accelerate, brake: Canyon Vista · Rock & clay
+PASS spawn, settle, accelerate, brake: Base Studio · Concrete
+PASS left/right screen-relative steering
+PASS independent body-state response
+PASS no instant speed boost; flat pump does not accelerate; descending game drag changes gradually
+PASS hold/release game hop, airtime and landing
+PASS synthetic rough-landing recovery
+PASS distinct ground/deck layer and elevated marker: cedar-crossing
+PASS distinct ground/deck layer and elevated marker: forest-overpass
+PASS six material grip definitions
+PASS marker and reset
+PASS 15023 terrain height and normal samples
+PASS fixed-step consistency across 30, 60, 120 Hz schedules
+PASS finite art-rig pose channels
+All numerical controller tests passed. No graphical playtesting or real-world model validation.
+PASS syntax checks: every source module and test
+NOT VERIFIED: real Three.js rendering or iPad performance (CDN DNS resolution failed).
